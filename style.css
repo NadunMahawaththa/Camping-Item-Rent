@@ -1,0 +1,40 @@
+/* Custom Scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-thumb { background: #27ae60; border-radius: 10px; }
+
+/* Navigation Glassmorphism */
+.navbar {
+    position: fixed;
+    top: 0; width: 100%;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 8%;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px); /* Glass effect */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    z-index: 1000;
+    transition: 0.5s;
+}
+
+.logo { font-size: 1.8rem; font-weight: 800; color: #fff; letter-spacing: 1px; }
+.logo span { color: #27ae60; }
+
+.nav-links { display: flex; list-style: none; }
+.nav-links li { margin-left: 30px; }
+.nav-links a {
+    text-decoration: none; color: #fff; font-weight: 500;
+    transition: 0.3s; position: relative;
+}
+
+.nav-links a::after {
+    content: ''; position: absolute; width: 0; height: 2px;
+    background: #27ae60; bottom: -5px; left: 0; transition: 0.3s;
+}
+
+.nav-links a:hover::after { width: 100%; }
+
+/* Hero Text Glow */
+.hero h1 {
+    font-size: 5rem; font-weight: 800;
+    text-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    margin-bottom: 20px;
+}
